@@ -1,0 +1,70 @@
+@font-face {
+   font-family:"BBH Bogle";
+   src: url(../fonts/BBHBogle-Regular.ttf)
+   format("truetype");
+   font-weight:400;
+   font-style: normal;
+   font-display: swap;
+}
+*{
+margin:1px ;
+padding:0 ;
+box-sizing: border-box;
+
+}
+h1{font-size: 60px ;; color: #747368;font-family:"BBH Bogle", sans-serif
+
+ ; letter-spacing: 5px;}
+
+
+h2{font-size: 35px;;letter-spacing: 3px;font-family: "fantasy",Arial, Helvetica, sans-serif;}
+
+body{background-color: #000000;color:#FFFFFF;}
+p,li,h3,h2{color: #FFFFFF;font-size:15px;font-family:"fantasy",Arial, Helvetica, sans-serif;}
+.cor-verde{
+color:#00ff37
+}
+.cor-vermelha{
+color: #ff0000;
+}
+.cor-azul{
+color: #0127ff;
+}
+h4,h5,h6{font-size:40px; }
+a{color: #FFFFFF;font-size:15px}
+   h2 span{color: #5d5d5f;}
+   a{text-decoration:none;
+      background-color: #0127ff;
+      width: 340px;
+      height: 66px;
+      display: block;
+      text-align:center;
+      line-height:66px;
+      border-radius: 36px;
+      margin:100px auto;
+     }
+    p span{margin:100px auto;}
+    img{display: block;
+      text-align:center;
+      line-height:66px;
+      margin:20px 70px;}
+   
+   
+      
+.centro {
+    display: block;
+    width: 100px;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+}
+p{display: block;
+    width: 100%;
+    text-align: center;
+    height: auto;
+    margin: 20px auto;}
+
+   
+
+
+
